@@ -1,4 +1,17 @@
-# Patinhas Pet Shop
+<div align="center">
+
+# 🐾 Patinhas Pet Shop
+
+Landing page institucional de um pet shop, com seções de serviços, depoimentos e agendamento direto pelo WhatsApp.
+
+<img src="https://img.shields.io/badge/Next.js%2016-14151f?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js 16" />
+<img src="https://img.shields.io/badge/React%2019-14151f?style=for-the-badge&logo=react&logoColor=60a5fa" alt="React 19" />
+<img src="https://img.shields.io/badge/TypeScript-14151f?style=for-the-badge&logo=typescript&logoColor=60a5fa" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Tailwind%204-14151f?style=for-the-badge&logo=tailwindcss&logoColor=4fd1c5" alt="Tailwind 4" />
+
+</div>
+
+---
 
 Landing page de um pet shop fictício, o **Patinhas Pet Shop**, feita em **Next.js 16 (App Router)** com React 19, TypeScript e TailwindCSS 4. É um projeto de estudo do curso: uma página única, institucional, que apresenta os serviços da loja e leva o visitante a agendar pelo WhatsApp.
 
